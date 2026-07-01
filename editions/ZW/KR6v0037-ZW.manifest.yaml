@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6v0037/ZW/v1
+canonical_location: https://kanripo.org/bkk/KR6v0037/ZW/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 瑜伽論卷第十四手記
+  identifiers:
+    krp: KR6v0037
+    cbeta: ZW03n0030
+    cbeta_old_id: ZW03n0030
+    authorityid: CA0008410
+    json_key: ZW0030
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW03/ZW03n0030.xml
+    old_id: ZW03n0030
+  edition:
+    short: ZW
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0037_000-ZW.yaml, hash: 'sha256:88cda92bc5c27dc7758db713b613b3cf2499d3d665717d2a896783b945020985'}
+  - {seq: 14, filename: KR6v0037_014-ZW.yaml, hash: 'sha256:d53bd061732fa4b8412ee4579660f314804234270d42610362ce3cb6a2e4e20f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0037_000-ZW.markers.yaml, hash: 'sha256:49022a91d7e9154680ca96b3d55264c1e39a3a0141871160c325b0fe24358ca0'}
+  - {seq: 14, role: markers, filename: assets/KR6v0037_014-ZW.markers.yaml, hash: 'sha256:945f4877e7b1c6833f85c10aeba6f5c63fb5b2662fde9f1cc7ff85f616a70e99'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0037_ZW_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 題解
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0037_ZW_000-mulu-2
+    span:
+    - front
+    - 457
+    - 457
+  label: 錄文
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0037_ZW_014-juan-start
+    span:
+    - body
+    - 0
+    - 14890
+  label: 瑜伽論卷第十四手記
+  type: juan
+  level: 1
+hash: sha256:6f0bdaba774c754d23c5569b0827983eacc93526f33f402c4897ed50cde31797
