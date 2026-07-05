@@ -16,11 +16,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0037_000.yaml, hash: 'sha256:380c9511f6cd435f6a05c69a914c60a212d16672a469f594eb20b635af5d64cd'}
-  - {seq: 14, filename: KR6v0037_014.yaml, hash: 'sha256:e7d0b26ec2bfddb11822ef93f01ca1fa5596a356e898a76fde5ad94740b60609'}
+  - {seq: 0, filename: KR6v0037_000.yaml, hash: 'sha256:88cda92bc5c27dc7758db713b613b3cf2499d3d665717d2a896783b945020985'}
+  - {seq: 14, filename: KR6v0037_014.yaml, hash: 'sha256:d53bd061732fa4b8412ee4579660f314804234270d42610362ce3cb6a2e4e20f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0037_000.markers.yaml, hash: 'sha256:efaef0ec963cf82866ea5cf1dc8a58f4a34781d86b6b77df7e3ba340e6a13f33'}
-  - {seq: 14, role: markers, filename: assets/KR6v0037_014.markers.yaml, hash: 'sha256:5b08ac806fd312dfab798bd91efb5ee70921d6f2bf3345fd341545deff7b7450'}
+  - {seq: 0, role: markers, filename: assets/KR6v0037_000.markers.yaml, hash: 'sha256:a30dd52c782e03eb83a6f1c56dcb07a7f05978abc4bf8c80eeb57bdb85dbb2e6'}
+  - {seq: 14, role: markers, filename: assets/KR6v0037_014.markers.yaml, hash: 'sha256:923cd8e1c99bef10bef2a86772c506f8749ddaa35a3d2007e92f1a9a05b43678'}
 table_of_contents:
 - ref:
     seq: 0
@@ -52,9 +52,6 @@ table_of_contents:
   label: 瑜伽論卷第十四手記
   type: juan
   level: 1
-hash: sha256:be231207f4ae924b3f0efe3fe2f2a4b084b31f89cecc4a745fb1b51f314288ea
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:40643dca14dfd2930e3ee5599a01eefdc9cfcbeb26efe2f6130017c3637a7e14
 editions:
 - short: ZW
