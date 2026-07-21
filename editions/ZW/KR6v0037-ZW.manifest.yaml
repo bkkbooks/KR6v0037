@@ -19,17 +19,17 @@ metadata:
     short: ZW
 assets:
   parts:
-  - {seq: 0, filename: KR6v0037_000-ZW.yaml, hash: 'sha256:88cda92bc5c27dc7758db713b613b3cf2499d3d665717d2a896783b945020985'}
+  - {seq: 0, filename: KR6v0037_000-ZW.yaml, hash: 'sha256:371386052be6bb3e266b1bd51b8084e413e0260fa6fbba1d450555b4ad625bc5'}
   - {seq: 14, filename: KR6v0037_014-ZW.yaml, hash: 'sha256:d53bd061732fa4b8412ee4579660f314804234270d42610362ce3cb6a2e4e20f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0037_000-ZW.markers.yaml, hash: 'sha256:49022a91d7e9154680ca96b3d55264c1e39a3a0141871160c325b0fe24358ca0'}
+  - {seq: 0, role: markers, filename: assets/KR6v0037_000-ZW.markers.yaml, hash: 'sha256:b81ae1a6b7be262d2d2418e6b3431d95c9fa9265e541b3365d1969847f7e24e5'}
   - {seq: 14, role: markers, filename: assets/KR6v0037_014-ZW.markers.yaml, hash: 'sha256:945f4877e7b1c6833f85c10aeba6f5c63fb5b2662fde9f1cc7ff85f616a70e99'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0037_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 題解
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0037_ZW_000-mulu-2
     span:
-    - front
+    - body
     - 457
     - 457
   label: 錄文
@@ -55,4 +55,4 @@ table_of_contents:
   label: 瑜伽論卷第十四手記
   type: juan
   level: 1
-hash: sha256:6f0bdaba774c754d23c5569b0827983eacc93526f33f402c4897ed50cde31797
+hash: sha256:af68d948aa35dcce201b3194024fead9322bb1954798e86f10e7a097dde65ef7

@@ -16,17 +16,17 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0037_000.yaml, hash: 'sha256:380c9511f6cd435f6a05c69a914c60a212d16672a469f594eb20b635af5d64cd'}
+  - {seq: 0, filename: KR6v0037_000.yaml, hash: 'sha256:5dc59641a1fc79e1d5adca1cc07f6c021d21c98f6da16b39c5cb4c7f888a96ad'}
   - {seq: 14, filename: KR6v0037_014.yaml, hash: 'sha256:51ec0126b8976c90463c02aa8351d768461bfb4917098b9496591dde8ec32777'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0037_000.markers.yaml, hash: 'sha256:41e9088f55ab5c8ae25275eb52c553ed18b1ec91d0abc72a079bf7195f1d3635'}
+  - {seq: 0, role: markers, filename: assets/KR6v0037_000.markers.yaml, hash: 'sha256:27e60be9a27cc7ddb4227b1957090edf02c5af865be7276d8dab7fc9c084222b'}
   - {seq: 14, role: markers, filename: assets/KR6v0037_014.markers.yaml, hash: 'sha256:b41239139df1cb7578e521153b3251b13bda3fd79bbf23766bee7a4428936eab'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0037_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 題解
@@ -36,7 +36,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0037_ZW_000-mulu-2
     span:
-    - front
+    - body
     - 457
     - 457
   label: 錄文
@@ -52,7 +52,7 @@ table_of_contents:
   label: 瑜伽論卷第十四手記
   type: juan
   level: 1
-hash: sha256:2b5cdc4546d522103e5091d13a7857540ff6fb1e94bbc4b09247eaf977d4a432
+hash: sha256:8f7b24a9faf3cfef0556238d7df89da81b397214ad53e85173c82dc804dfb985
 editions:
 - short: ZW
 mappings:
